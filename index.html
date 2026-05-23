@@ -65,7 +65,6 @@
             gap: 8px;
             box-shadow: 0 5px 15px rgba(0,0,0,0.5);
             cursor: pointer;
-            font-family: 'Montserrat', sans-serif;
         }
 
         /* --- ANIMAÇÃO DO AVIÃO NO TOPO --- */
@@ -134,7 +133,7 @@
             cursor: pointer;
         }
 
-        /* --- CONTAINER DO CONTEÚDO --- */
+        /* --- CONTAINER DO CONTEÚDO CAPÍTULO I --- */
         .main-container { opacity: 0; transition: opacity 1.5s ease; width: 100%; }
 
         section { 
@@ -231,6 +230,24 @@
         .cat-luxury-row { display: flex; flex-direction: column; align-items: center; gap: 25px; width: 100%; }
         .cat-avatar { width: 200px; height: 200px; border-radius: 50%; border: 2px solid var(--gold); object-fit: cover; box-shadow: 0 0 25px rgba(229,169,60,0.25); }
 
+        /* --- SEPARADOR DE CAPÍTULO DE LUXO --- */
+        .chapter-divider {
+            margin: 60px auto;
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 1.5rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+        }
+        .chapter-divider::before, .chapter-divider::after {
+            content: ""; position: absolute; top: 50%; width: 25%; height: 1px; background: linear-gradient(to right, transparent, var(--gold));
+        }
+        .chapter-divider::before { left: 0; }
+        .chapter-divider::after { right: 0; transform: rotate(180deg); }
+
         /* --- ASSINATURA INTERNA --- */
         .signature-box {
             border: 1px dashed var(--gold);
@@ -315,16 +332,17 @@
                     </div>
                     <div class="card-details">
                         <h3>Intensidade e Elegância</h3>
-                        <p>A força da sua personalidade refletida na vivacidade do seu olhar e da sua postura.</p>
+                        <p>A força da sua personalidade refletida na vivacidade do seu olhar e da sua postura nativa.</p>
                     </div>
                 </div>
+                
                 <div class="premium-card">
                     <div class="img-wrapper">
-                        <img src="https://i.imgur.com/HzZEgsM.jpeg" alt="O Sorriso Absoluto">
+                        <img src="https://i.imgur.com/SR2KoTh.jpeg" alt="A Essência Pura">
                     </div>
                     <div class="card-details">
-                        <h3>A Mente que Encanta</h3>
-                        <p>Onde a sabedoria encontra o sorriso mais lindo, sincero e espontâneo.</p>
+                        <h3>Beleza Autêntica</h3>
+                        <p>Sua luz e magnetismo mais marcantes nascem com naturalidade, de dentro para fora.</p>
                     </div>
                 </div>
             </div>
@@ -343,18 +361,6 @@
                     Admirar você por fora é maravilhoso, mas mergulhar na sua essência é o que torna essa viagem inesquecível. A forma carinhosa, protetora e cheia de <span class="highlight">dedicação</span> com que você trata sua família revela o tamanho real da sua nobreza. Você carrega valores raros, moldados com caráter, respeito e lealdade.
                 </div>
             </div>
-
-            <div class="gallery-showcase" style="margin-top: 40px;">
-                <div class="premium-card">
-                    <div class="img-wrapper">
-                        <img src="https://i.imgur.com/SR2KoTh.jpeg" alt="A Essência Pura">
-                    </div>
-                    <div class="card-details">
-                        <h3>Beleza Autêntica</h3>
-                        <p>Sua luz e magnetismo mais bonitos nascem de dentro para fora.</p>
-                    </div>
-                </div>
-            </div>
         </section>
 
         <section class="reveal">
@@ -369,25 +375,57 @@
             </div>
         </section>
 
-        <section class="reveal">
-            <h2>A Última Parada</h2>
-            <div class="escala-tag">Voo do Futuro</div>
 
-            <div class="feature-block" style="margin-bottom: 50px;">
-                <div class="feature-img-box">
-                    <img src="https://i.imgur.com/pDjYlFD.jpeg" alt="Suzy na Infância">
+        <div class="chapter-divider">Capítulo II</div>
+
+
+        <section class="reveal">
+            <h2>A Expressão da Sabedoria</h2>
+            <div class="escala-tag">Escala 5: O Sorriso Absoluto</div>
+
+            <div class="gallery-showcase">
+                <div class="premium-card">
+                    <div class="img-wrapper">
+                        <img src="https://i.imgur.com/HzZEgsM.jpeg" alt="O Sorriso de Suzy">
+                    </div>
+                    <div class="card-details">
+                        <h3>A Mente que Encanta</h3>
+                        <p>Seu sorriso desarmante carrega consigo o traço mais lindo do seu ser: uma inteligência viva, sagaz e profundamente cativante.</p>
+                    </div>
                 </div>
-                <div class="luxury-text-box" style="line-height: 1.8;">
-                    Esta viagem pelo seu ser faz uma pausa por aqui, mas o seu verdadeiro voo está apenas começando. A garra que você dedica aos seus estudos para virar <span class="highlight">Delegada</span>, combinada com o orgulho puro guardado em sua essência desde a infância, são o motor indestrutível que te levará a conquistar qualquer altura. 
-                    
-                    <div style="border: 1px dashed var(--gold); padding: 15px; margin-top: 25px; border-radius: 10px; background: rgba(225, 169, 60, 0.01); margin-bottom: 20px;">
+            </div>
+
+            <div class="luxury-text-box" style="margin-top: 30px;">
+                Seu sorriso não é apenas uma reação bonita; é o reflexo de uma mente extraordinariamente brilhante. É a prova de que a sua <span class="highlight">inteligência</span> e seu carisma andam de mãos dadas, capazes de transformar qualquer ambiente e de superar qualquer barreira que surja no seu caminho.
+            </div>
+        </section>
+
+        <section class="reveal">
+            <h2>Horizonte Sem Limites</h2>
+            <div class="escala-tag">Última Parada: O Destino do Seu Sonho</div>
+
+            <div class="feature-block">
+                <div class="feature-img-box">
+                    <img src="https://i.imgur.com/86JGkJB.jpeg" alt="Suzy Futura Delegada">
+                </div>
+                <div class="luxury-text-box">
+                    A mesma garra que você usa no dia a dia é a força que está desenhando o seu futuro. Ver a sua obstinação e foco estudando para se tornar uma <span class="highlight">Delegada de Polícia</span> é algo que impõe respeito e admiração profunda. Nenhuma barreira é alta demais para a sua mente e a sua vontade.
+                </div>
+            </div>
+
+            <div class="premium-card" style="margin-top: 40px; max-width: 550px; margin-left: auto; margin-right: auto;">
+                <div class="img-wrapper">
+                    <img src="https://i.imgur.com/pDjYlFD.jpeg" alt="Suzy Criança">
+                </div>
+                <div class="card-details" style="line-height: 1.8;">
+                    <div style="border: 1px dashed var(--gold); padding: 15px; margin-bottom: 20px; border-radius: 10px; background: rgba(225, 169, 60, 0.01);">
                         <p style="font-size: 1.05rem; font-weight: 500; font-family: 'Cinzel', serif; color: var(--gold); letter-spacing: 1px;">
                             "Nunca se esqueça: existe alguém muito especial que sempre te admira e que se enche de um orgulho imenso ao ver a mulher incrível que você está se tornando."
                         </p>
                     </div>
 
                     <div class="signature-box">
-                        <p style="font-size: 1.05rem; font-style: italic; line-height: 1.8;">
+                        <p style="font-size: 1.05rem; font-style: italic; color: #fff;">
                             "O avião não para de decolar enquanto você estiver viva. Você vai longe, futura delegada Suzy. O hoje depende de você."
                         </p>
                         <div class="signature-line">Assinado: Tempo. Professor Vida.</div>
